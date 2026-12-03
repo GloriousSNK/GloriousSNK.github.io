@@ -1,0 +1,12 @@
+# OS / editor clutter
+desktop.ini
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/
+
+# local tooling
+.claude/
+
+# drafts not meant for the site
+cv.html

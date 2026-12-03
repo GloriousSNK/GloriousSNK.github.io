@@ -1,0 +1,39 @@
+h1 {
+  display: inline;
+}
+
+/* "hi i'm narayan!!!" */
+.wave {
+  color: plum;
+  text-decoration: underline wavy;
+}
+
+/* the big gaps */
+.hi      { margin: 37px 0 34px; }
+.gallery { margin-top: 70px; }
+.spaced  { margin-top: 54px; }
+
+/* photo row */
+.gallery {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 16px;
+}
+.gallery figure {
+  margin: 0;
+  flex: 0 1 auto;
+  min-width: 0;
+  text-align: center;
+}
+.gallery img {
+  height: 370px;
+  width: auto;
+  max-width: 100%;
+  object-fit: cover;
+}
+
+@media (max-width: 600px) {
+  .gallery { flex-direction: column; align-items: center; }
+  .gallery img { height: auto; width: 100%; }
+}
